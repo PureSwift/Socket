@@ -1,4 +1,8 @@
+#if canImport(System)
+import System
+#else
 import SystemPackage
+#endif
 
 /// Socket Address
 public protocol SocketAddress: Sendable {
