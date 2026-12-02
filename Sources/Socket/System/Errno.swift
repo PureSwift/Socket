@@ -5,7 +5,11 @@
 //  Created by Alsey Coleman Miller on 4/26/22.
 //
 
+#if canImport(System)
+import System
+#else
 import SystemPackage
+#endif
 
 extension Errno {
   internal static var current: Errno {
