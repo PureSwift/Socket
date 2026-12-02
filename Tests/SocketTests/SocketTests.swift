@@ -1,6 +1,10 @@
 import Foundation
 import Testing
+#if canImport(System)
+import System
+#else
 import SystemPackage
+#endif
 import Logging
 @testable import Socket
 
