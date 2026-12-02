@@ -8,7 +8,11 @@
 #if os(Linux) || os(Android) || canImport(Darwin)
 
 import Foundation
+#if canImport(System)
+import System
+#else
 import SystemPackage
+#endif
 
 // only the C shims are needed, because the CMSG_* accessors are macros, and unlike the
 // other syscall wrappers they are used on Darwin as well as Linux and Android
