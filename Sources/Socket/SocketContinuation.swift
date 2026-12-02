@@ -6,7 +6,11 @@
 //
 
 import Foundation
+#if canImport(System)
+import System
+#else
 import SystemPackage
+#endif
 
 #if DEBUG
 internal struct SocketContinuation<T, E>: Sendable where E: Error, T: Sendable {
