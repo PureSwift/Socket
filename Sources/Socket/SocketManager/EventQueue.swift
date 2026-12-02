@@ -3,7 +3,11 @@
 //  Socket
 //
 
+#if canImport(System)
+import System
+#else
 import SystemPackage
+#endif
 
 /// A kernel-side registration of file descriptors and interest masks.
 internal protocol EventQueue: Sendable {
