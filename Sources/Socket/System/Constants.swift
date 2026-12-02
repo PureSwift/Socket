@@ -1,4 +1,8 @@
+#if canImport(System)
+import System
+#else
 import SystemPackage
+#endif
 import CSocket
 #if canImport(Darwin)
 import Darwin
