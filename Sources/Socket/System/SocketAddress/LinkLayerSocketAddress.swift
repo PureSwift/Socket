@@ -7,7 +7,7 @@
 
 #if canImport(Darwin) || os(Linux)
 import Foundation
-#if canImport(System)
+#if canImport(System) && !canImport(Darwin)
 import System
 #else
 import SystemPackage
