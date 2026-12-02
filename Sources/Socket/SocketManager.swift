@@ -6,7 +6,11 @@
 //
 
 import Foundation
+#if canImport(System)
+import System
+#else
 import SystemPackage
+#endif
 
 /// Socket Manager
 public protocol SocketManager: AnyObject, Sendable {
