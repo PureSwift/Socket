@@ -6,7 +6,11 @@
 //
 
 #if !os(Android)
+#if canImport(System)
+import System
+#else
 import SystemPackage
+#endif
 
 /// Unix Socket Address
 public struct UnixSocketAddress: SocketAddress, Equatable, Hashable {
