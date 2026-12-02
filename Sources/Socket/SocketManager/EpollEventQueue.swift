@@ -12,7 +12,11 @@ import Musl
 #elseif canImport(Android)
 import Android
 #endif
+#if canImport(System)
+import System
+#else
 import SystemPackage
+#endif
 
 /// Event queue backed by `epoll(7)`.
 ///
