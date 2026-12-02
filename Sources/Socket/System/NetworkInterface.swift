@@ -5,7 +5,11 @@
 //  Created by Alsey Coleman Miller on 6/8/22.
 //
 
+#if canImport(System)
+import System
+#else
 import SystemPackage
+#endif
 import CSocket
 
 /// UNIX Network Interface
