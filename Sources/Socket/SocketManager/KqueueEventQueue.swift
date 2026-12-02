@@ -5,7 +5,7 @@
 
 #if canImport(Darwin)
 import Darwin
-#if canImport(System)
+#if canImport(System) && !canImport(Darwin)
 import System
 #else
 import SystemPackage
