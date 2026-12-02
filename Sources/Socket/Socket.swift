@@ -6,7 +6,7 @@
 //
 
 import Foundation
-#if canImport(System)
+#if canImport(System) && !canImport(Darwin)
 @_exported import System
 #else
 @_exported import SystemPackage
