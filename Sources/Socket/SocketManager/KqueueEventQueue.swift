@@ -5,7 +5,11 @@
 
 #if canImport(Darwin)
 import Darwin
+#if canImport(System)
+import System
+#else
 import SystemPackage
+#endif
 
 /// Event queue backed by `kqueue(2)`.
 ///
