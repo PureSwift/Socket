@@ -6,7 +6,11 @@
 #if os(Linux) || os(Android) || canImport(Darwin)
 
 import Foundation
+#if canImport(System)
+import System
+#else
 import SystemPackage
+#endif
 import Testing
 @testable import Socket
 
