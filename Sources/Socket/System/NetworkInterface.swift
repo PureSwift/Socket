@@ -5,7 +5,7 @@
 //  Created by Alsey Coleman Miller on 6/8/22.
 //
 
-#if canImport(System)
+#if canImport(System) && !canImport(Darwin)
 import System
 #else
 import SystemPackage
