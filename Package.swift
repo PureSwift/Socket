@@ -41,12 +41,14 @@ var package = Package(
                     package: "swift-system"
                 ),
             ],
+            exclude: ["CMakeLists.txt"],
             swiftSettings: [
                 .define("ENABLE_MOCKING", .when(configuration: .debug))
             ]
         ),
         .target(
-            name: "CSocket"
+            name: "CSocket",
+            exclude: ["CMakeLists.txt"]
         ),
         .testTarget(
             name: "SocketTests",
