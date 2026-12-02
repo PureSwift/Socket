@@ -4,7 +4,11 @@
 //
 
 import Foundation
+#if canImport(System)
+import System
+#else
 import SystemPackage
+#endif
 
 /// The kernel event queue, shared by the manager, each socket and the monitor thread.
 ///
