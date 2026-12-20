@@ -133,8 +133,9 @@ public actor MachMessagePort {
                 let source = storage.right.withBorrowedName { DispatchSource.makeMachReceiveSource(port: $0) }
                 // The right must outlive cancellation of the dispatch source.
                 source.setCancelHandler { _ = storage }
-                source.setEventHandler { [weak self] in
-                    Task { await self?.finish(id, result: .success(())) }
+                source.setEventHandler { @Sendable [weak self] in
+                    guard let self else { return }
+                    Task { await self.finish(id, result: .success(())) }
                 }
                 waiter = Waiter(id: id, continuation: continuation, source: source)
                 source.resume()
